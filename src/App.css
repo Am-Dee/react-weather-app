@@ -1,0 +1,145 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(to right, #c4acac, #7c8eca);
+  min-height: 100vh;
+  justify-content: center;
+}
+
+.weather-app {
+  text-align: center;
+  padding: 2rem;
+}
+
+.input-section {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+input {
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: 1px solid #aaa;
+  width: 250px;
+  transition: all 0.2s ease-in-out;
+}
+
+input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+button {
+  padding: 0.6rem 1.2rem;
+  background-color: #363737;
+  border: none;
+  color: yellowgreen;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #494a4a;
+  color: yellow;
+}
+
+.unit-toggle {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.unit-toggle button {
+  padding: 0.4rem 1rem;
+  border: 1px solid #007bff;
+  background-color: transparent;
+  color: #007bff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.unit-toggle .active {
+  background-color: #007bff;
+  color: white;
+}
+
+.weather-info {
+  margin-top: 2rem;
+  background: lightgray;
+  color: black;
+  padding: 1.5rem 2rem;
+  border: 5px outset gray;
+  border-radius: 15px;
+  display: inline-block;
+  box-shadow: 10px 10px 25px black;
+  max-width: 400px;
+}
+
+.weather-info p {
+  margin: 0.4rem 0;
+  font-size: 1.1rem;
+}
+
+.error-msg {
+  color: red;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+.loading-msg {
+  margin-top: 1rem;
+  font-style: italic;
+  color: #333;
+}
+
+.recent-cities {
+  margin-top: 2rem;
+}
+
+.recent-cities ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.recent-cities li {
+  background-color: #f1f1f1;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.recent-cities li:hover {
+  background-color: #ddd;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .input-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  input,
+  button {
+    width: 90%;
+  }
+
+  .weather-info {
+    width: 90%;
+    padding: 1.2rem;
+  }
+}
